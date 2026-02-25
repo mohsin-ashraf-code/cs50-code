@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: sort1 is Bubble Sort because Bubble Sort has a O-case time complexity of O(n) (or Omega(n)) when the array is already sorted as the it just makes one round and that's it.
+
+sort2 uses: Merge Sort
+
+How do you know?: as sort2 took SIGNIFICANTLY less time (0.03 s) comapered to sort1 (0.5 s) on random10000.txt, it is merge sort beacuse merge is ALWAYS FASTER with BIG DATA SETS.
+
+sort3 uses: Selection Sort
+
+How do you know?: It the only option left and ALSO, it took more time than bublle sort DESPTE THE DATA BEING ALREADY SORTED
